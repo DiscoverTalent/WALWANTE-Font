@@ -128,7 +128,7 @@ for style,weight,italic in styles:
         name=f'uni{ord(c):04X}'; g,adv=build_glyph(c,weight,italic); glyf[name]=g; metrics[name]=(adv,50)
     fb.setupGlyf(glyf); fb.setupHorizontalMetrics(metrics)
     fb.setupHorizontalHeader(ascent=900,descent=-250)
-    fb.setupNameTable({'familyName':'WALWANTE','styleName':style,'uniqueFontIdentifier':f'WALWANTE-{style}-0.1','fullName':f'WALWANTE {style}','psName':f'WALWANTE-{style}','version':'Version 0.1'})
+    fb.setupNameTable({'copyright':'Copyright 2026 Dr. Vinod Walwante. All rights reserved.','familyName':'WALWANTE','styleName':style,'uniqueFontIdentifier':f'WALWANTE-{style}-0.1','fullName':f'WALWANTE {style}','psName':f'WALWANTE-{style}','version':'Version 0.1','designer':'Dr. Vinod Walwante','manufacturer':'VVW Media','description':'WALWANTE futuristic technology-inspired typeface family, created by Dr. Vinod Walwante and published by VVW Media.','vendorURL':'https://www.vvwmedia.com/','designerURL':'https://www.vvwmedia.com/2026/12/walwante-font.html'})
     fb.setupOS2(sTypoAscender=900,sTypoDescender=-250,usWinAscent=1000,usWinDescent=300,usWeightClass=max(100,min(900,round(weight*5))),sxHeight=520,sCapHeight=800)
     fb.setupPost(); fb.setupMaxp()
     out=FONTS/f'WALWANTE-{style}.ttf'; fb.save(out)
