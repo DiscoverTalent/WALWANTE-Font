@@ -1,9 +1,44 @@
-WALWANTE licensing plan (Pubished by Dr Vinod Walwante)
+WALWANTE — LICENSING PLAN
 
-Intended model:
-- Free personal use under a clearly written personal-use license.
-- Paid commercial use under a separate commercial EULA.
+Created by: Dr. Vinod Walwante
+Founder & CEO
+Published by: VVW Media
+Technology & Education Partner: Discover Talent
 
-Before publication, define permitted users/seats, client work, embedding, web/app use, redistribution restrictions, modification rights, upgrades, refunds, and attribution requirements. Have the final terms reviewed for the jurisdictions in which the font will be sold.
+1. INTENDED LICENSING MODEL
 
-Current prototype files are development previews. No public redistribution or commercial-use permission is granted by this planning note.
+A. Personal-use licence
+A free personal-use licence is planned. It will define eligible personal, non-commercial uses and any limits on sharing, installation, modification, embedding and redistribution.
+
+B. Commercial licence
+A separate paid commercial licence/EULA is planned for businesses, agencies, publishers and professional users. It will define permitted users/seats, client work, desktop use, web and app embedding, broadcast use, server use, modification, transfer, upgrades and redistribution restrictions.
+
+2. CURRENT PROTOTYPE STATUS
+
+The files in this repository are development prototypes only. This planning document is not a licence and does not grant permission to redistribute, resell, modify, embed or use the prototype files commercially. Do not treat the planned free personal-use or paid commercial model as active until the final written licences are published.
+
+3. CREATOR AND PUBLISHING ATTRIBUTION
+
+Creator: Dr. Vinod Walwante
+Publisher: VVW Media
+Technology & Education Partner: Discover Talent
+
+The typeface is credited to Dr. Vinod Walwante. VVW Media is the publishing and distribution brand. Discover Talent is identified as a technology and education partner, not as a separate font creator.
+
+4. FINALIZATION REQUIRED BEFORE RELEASE
+
+Before a public release, finalize and review:
+- Exact permitted personal and commercial uses.
+- Number of users, devices and seats.
+- Client work and logo/trademark use.
+- Desktop, web, app, e-book, server and document embedding.
+- Modification, conversion and derivative works.
+- Redistribution and resale restrictions.
+- Licence duration, upgrades, support and refunds.
+- Attribution requirements and enforcement.
+- Applicable governing law and dispute terms.
+
+The final licences should be reviewed by a qualified legal professional for the intended markets.
+
+© 2026 Dr. Vinod Walwante. All rights reserved.
+Published by VVW Media.
