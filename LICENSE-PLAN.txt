@@ -1,0 +1,9 @@
+WALWANTE licensing plan (not yet a binding license)
+
+Intended model:
+- Free personal use under a clearly written personal-use license.
+- Paid commercial use under a separate commercial EULA.
+
+Before publication, define permitted users/seats, client work, embedding, web/app use, redistribution restrictions, modification rights, upgrades, refunds, and attribution requirements. Have the final terms reviewed for the jurisdictions in which the font will be sold.
+
+Current prototype files are development previews. No public redistribution or commercial-use permission is granted by this planning note.
